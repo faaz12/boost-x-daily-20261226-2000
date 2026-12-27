@@ -1,6 +1,10 @@
 # boost-x-daily-20261226-2000
 
-Entry for the make.fun "Boost newest posts on X" bounty: https://make.fun/bounty/boost-x-daily-20261226-2000
+[![make.fun](https://make.fun/badge/boost-x-daily-20261226-2000.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261226-2000/faaz12/boost-x-daily-20261226-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261226-2000/faaz12/boost-x-daily-20261226-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000)
+
+Entry for the make.fun "Boost newest posts on X" bounty: [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261226-2000)
 
 - Bounty closes: 28 Dec 2026, 03.00 WIB
 - Play code: `makefun-hedge-vanilla-flagpole`
